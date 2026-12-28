@@ -1,0 +1,10 @@
+cohort	patient	slide	grid	row	col	label	rna	section	local
+Demo	P1	A	square	0	0	-1	0	0	0
+Demo	P1	A	square	0	1	-1	4	4	1
+Demo	P1	A	square	0	2	1	5	5	2
+Demo	P1	A	square	0	3	1	6	6	6
+Demo	P2	B	hex	3	1	-1	1	1	1
+Demo	P2	B	hex	3	3	-1	2	2	2
+Demo	P2	B	hex	3	5	1	6	3	6
+Demo	P2	B	hex	3	7	1	7	7	7
+Demo	P2	C	square	1	1	0	3	2	3
