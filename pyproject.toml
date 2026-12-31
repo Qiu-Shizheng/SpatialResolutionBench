@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "spatialresbench"
-version = "0.1.0"
+version = "0.2.0"
 description = "Measure spatial fidelity in gene expression maps and locate molecular changes on annotated tissue paths"
 readme = "README.md"
 requires-python = ">=3.10"

@@ -108,3 +108,7 @@ Use a distinct model identifier for every combination of features, penalty and w
 ## Evaluate known crossings
 
 `interface_scores(observed, predicted, labels, pairs, quantile=0.9)` accepts one contrast per spot, labels as above and first-neighbour pairs. It reports accuracy towards tumour, recall for rises and falls, balanced accuracy, and the accuracy of always predicting a rise. The threshold for a large change is the chosen quantile of all absolute predicted differences on the slide. Sensitivity is the fraction of annotated crossings at or above that threshold. The internal rate uses pairs within either labelled tissue class. Internal changes may reflect real biology. The function returns NaN for empty denominators.
+
+## Additional analyses
+
+Use the [model selection tutorial](objectives.md) to compare gene-wise, marker-contrast and peak-distance objectives on the same candidate set. Use the [sliding window tutorial](windows.md) to separate a midpoint preference from agreement with an annotated crossing. The two modules accept arbitrary study identifiers and require no network access.

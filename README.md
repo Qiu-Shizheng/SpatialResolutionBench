@@ -40,6 +40,13 @@ python examples/nested.py
 
 This standalone example generates five patients and seven sections. It holds out each patient in turn, tests four ridge penalties and five smoothing weights within the remaining patients, refits the selected models and prints held-out scores as CSV. The selection rules maximise whole-section or adjacent agreement.
 
+## Compare selection objectives and window positions
+
+- [Select models using marker expression or peak distance](docs/objectives.md). Evaluate five validation objectives for each candidate, average within patients and keep outer test patients separate.
+- [Move the annotated edge away from the midpoint](docs/windows.md). Compare the midpoint, the annotated edge and predictions in three overlapping four-spot windows on each six-spot path.
+
+Both tutorials include runnable examples with synthetic data. Each analysis uses patients as the resampling unit where uncertainty is reported.
+
 ## Use your own data
 
 The [user guide](docs/guide.md) describes table columns, coordinate conventions, model fitting, tie handling, reference rules, uncertainty estimates and validation checks. Use one section per map file. A path table may contain multiple cohorts, patients and sections.
